@@ -1,7 +1,7 @@
 # Qortium Development
 
-[Qortium](https://qortium.app) is a Qortal-family blockchain and QDN platform
-for publishing, messaging, apps, files, identity, and community-run services on
+[Qortium](https://qortium.app) is a Qortal-family blockchain and data network
+for publishing media, messaging, apps, files, identity, and community-run services on
 one network.
 
 Qortium is currently running **Previewnet**, a live but temporary network where
@@ -13,7 +13,7 @@ governance, and whether the network needs a native coin.
 
 > **Early preview:** Qortium has not yet had a production security review.
 > Expect resets, incomplete features, and breaking changes. Do not use Qortium
-> Home—or any wallet-related Qortium code—with wallets holding meaningful funds.
+> Home or any wallet-related Qortium code with wallets holding meaningful funds.
 
 ## Start here
 
